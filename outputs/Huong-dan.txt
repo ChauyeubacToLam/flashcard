@@ -1,0 +1,29 @@
+LẬT TỪ  /  Học từ vựng cùng Codex
+
+DÙNG MỘT MÌNH
+Mở Lat-Tu.html bằng Chrome hoặc Edge. Không cần cài đặt hay đăng nhập. Nhấn / hoặc kính lúp để tra từ. Bấm Bộ thẻ, chọn một chủ đề rồi bấm Học thẻ. Chạm để lật, dùng mũi tên để di chuyển. Vị trí đọc được ghi nhớ trên trình duyệt. Để quay lại, mở bộ và bấm Học tiếp. Lưu từng từ hoặc cả bộ, sau đó vào Ôn tập. Thẻ mới được ôn hôm nay. Ba mức tự đánh giá hẹn lại sau 1, 3 hoặc 7 ngày. Bấm bút chì trong Sổ tay để sửa nghĩa, đặt câu hoặc xóa thẻ.
+
+DỮ LIỆU
+Thẻ, ngày ôn, các bộ tự nhập và điểm cá nhân được lưu trên trình duyệt hiện tại. Chuyển tệp sang nơi khác, đổi trình duyệt, đổi địa chỉ truy cập hoặc xóa dữ liệu trang có thể khiến bạn không còn thấy dữ liệu cũ. Bản phòng học và tệp cá nhân có vùng lưu riêng. Giọng đọc tùy thuộc thiết bị. Liên kết tra cứu bổ sung Cambridge cần mạng.
+
+67 bộ đóng gói sẵn có 19.190 lượt thẻ. Một từ có thể gặp lại ở nhiều chủ đề. Các bộ 500 thẻ là danh sách mở rộng, được sắp xếp gần đúng theo tần suất, không phải phân loại CEFR chính thức. Bộ luyện thi mang tính tham khảo. Một số nghĩa được lọc tự động, hãy kiểm tra lại nghĩa trong câu trước khi ghi nhớ. Câu ví dụ có trong các thẻ mẫu được biên soạn, các thẻ khác có thể trống. Để thêm bộ, chọn Bộ thẻ → Nhập bộ thẻ, dán 2–3 cột Từ, Nghĩa, Ví dụ từ bảng tính. Quiz cần ít nhất 10 từ khác nhau.
+
+PHÒNG HỌC TÙY CHỌN
+Máy chủ cần Node.js 20 trở lên. Giữ Lat-Tu.html và lop-hoc.cjs trong cùng một thư mục. Mở Terminal tại thư mục đã giải nén.
+• Thử trên máy này bằng lệnh node lop-hoc.cjs
+• Mở cho lớp trong cùng mạng tin cậy bằng lệnh node lop-hoc.cjs --lan
+• Mở địa chỉ in trong Terminal. Các máy khác dùng địa chỉ cùng mạng, không dùng địa chỉ 127.0.0.1. Mạng phải cho phép các máy kết nối với nhau.
+• Mỗi người chọn một biệt danh riêng. Hoàn thành 10 câu Quiz, bấm Xếp hạng → Làm mới. Điểm cao nhất của từng biệt danh được giữ tới khi tắt máy chủ bằng Ctrl+C. Máy chủ nhận tên bộ, biệt danh và điểm, không nhận danh sách từ cá nhân. Hãy tránh nhập thông tin riêng tư.
+• Chế độ này phục vụ demo trong lớp, không có xác thực hay chống gian lận. Không mở máy chủ trực tiếp cho Internet. Người tham gia Zoom ở mạng khác dùng bản cá nhân. Chưa có dịch vụ lưu trữ trực tuyến.
+
+WEBINAR
+Mở So-tay-demo.html cùng thư mục để xem lời dẫn, prompt và ba bản diễn thử. Prompt.txt dùng được với Codex. Đây là bản triển khai đã hoàn thiện qua nhiều lượt làm và kiểm thử. Kết quả một lần sinh mã mới có thể khác.
+
+NGUỒN
+Nội dung chủ đề và minh họa được biên soạn riêng. Nghĩa từ điển được chọn lọc, rút gọn và chỉnh sửa từ Wiktionary tiếng Việt của cộng đồng đóng góp qua Kaikki.org / Wiktextract, sắp thứ tự với wordfreq của Robyn Speer. Dữ liệu từ vựng đã điều chỉnh chia sẻ theo CC BY-SA 4.0.
+https://vi.wiktionary.org/
+https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20Anh/index.html
+https://github.com/rspeer/wordfreq
+https://creativecommons.org/licenses/by-sa/4.0/
+Be Vietnam Pro theo SIL Open Font License, kèm giấy phép trong mã HTML.
+

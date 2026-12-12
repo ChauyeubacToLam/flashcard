@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lật Từ · Ôn từ vựng</title>
+<style>
+@@font
+:root{--ink:#252638;--muted:#686877;--line:#e8e6df;--gold:#ffce56;--paper:#fbfaf6;--dark:#222334;--green:#19684a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 'Be Vietnam Pro',sans-serif}
+h1,h2,p{margin:0}h1,h2,.logo{letter-spacing:-.045em}h2{font-size:23px}h1{font-size:clamp(33px,4vw,46px);line-height:1.25;font-weight:800}svg{display:block;flex:none}
+button,input,textarea{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;min-height:44px;border-radius:13px;padding:0 15px;transition:background .17s,box-shadow .17s,transform .17s}
+button:active{transform:translateY(1px)}button:hover{background:#eeece6}button:focus-visible,input:focus,textarea:focus{outline:3px solid #6864ce;outline-offset:3px}button:disabled{opacity:.55;cursor:default}
+[hidden]{display:none!important}.row,header,.logo,.date,.tag,.bar,.sectionTitle,.next,footer{display:flex;align-items:center;gap:10px}
+header,.bar,.sectionTitle{justify-content:space-between}
+.wrap{max-width:1000px;width:91%;margin:auto}
+header{padding:27px 0}.logo{font-size:26px;font-weight:800}.date{color:var(--muted);font-size:14px;font-weight:600;margin-left:auto;margin-right:19px;gap:8px}
+.primary,.gold{min-height:49px;padding:0 22px;font-weight:700}.primary{background:var(--dark);color:white}.primary:hover{background:#41435c}.gold{background:var(--gold);color:var(--ink)}.gold:hover{background:#ffc333}
+.hero{isolation:isolate;overflow:hidden;background:#ffe395;position:relative;border:1px solid #f2d074;border-radius:27px;padding:36px 5%;min-height:255px;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;opacity:.33;background:radial-gradient(#d5a642 .85px,transparent 1px) 0 0/15px 15px;mask-image:linear-gradient(90deg,transparent 22%,#000 80%)}
+.hero .art{position:absolute;right:2%;bottom:2%;width:46%;max-height:96%;z-index:-1}
+.tag{font-size:13px;color:#665125;font-weight:700;letter-spacing:.1em;text-transform:uppercase;gap:8px}.hero h1{margin:8px 0 24px}.hero button{gap:18px;min-height:52px}.hero p{margin:-12px 0 20px;color:#57451f}.copy{max-width:57%}
+.sectionTitle{margin:33px 0 16px}.tabs{display:flex;border-radius:13px;background:#efeee8;padding:4px}.tabs button{font-size:14px;min-height:44px;border-radius:10px;padding:0 17px;color:#636370}.tabs button[aria-pressed=true]{background:white;box-shadow:0 1px 5px #25263818;color:var(--ink)}
+.list,dialog,.flash,.summary{background:#fff;border-radius:21px;border:1px solid var(--line);box-shadow:0 3px 6px #292a3805}
+.item{display:grid;align-items:center;gap:16px;grid-template-columns:48px 1fr 1.35fr auto 44px;padding:17px 20px 17px 25px}
+.item+.item,.result+.result{border-top:1px solid var(--line)}.item strong{font-size:18px;letter-spacing:-.02em}.meaning{color:#535363}.item strong,.meaning,.word,.result,.notice,#removeText,.last,.example{overflow-wrap:anywhere;min-width:0}
+.tile{border-radius:15px;width:48px;height:48px;display:grid;place-items:center}
+.c0{background:#efeaff;color:#6850af}.c1{background:#ffefdc;color:#a25020}.c2{background:#ddf4eb;color:#1b7656}.c3{background:#e5efff;color:#315ba2}
+.next{font-weight:600;font-size:13px;gap:6px;border-radius:10px;padding:6px 11px;background:#f3f3f6;color:#606073;justify-self:end}.due{background:#e5f6eb;color:var(--green)}
+.icon{padding:0;width:44px;color:var(--muted);flex:none}footer{font-size:13px;color:var(--muted);justify-content:center;margin:24px auto 32px;text-align:center;gap:7px}
+dialog{padding:26px;width:min(450px,94%);color:var(--ink);max-height:94dvh}dialog::backdrop{background:#15152366;backdrop-filter:blur(3px)}
+label{display:block;margin:15px 0 6px;font-weight:600;font-size:15px}
+label span,small{color:var(--muted);font-weight:400;font-size:14px}
+input,textarea{width:100%;padding:12px 14px;display:block;border:1px solid #cbcbd1;border-radius:12px;background:white;resize:vertical}input[aria-invalid=true]{border-color:#b22719}.err{color:#a22f1e;font-size:14px;display:block;margin-top:7px}.actions{margin-top:23px;display:flex;justify-content:flex-end;gap:8px}.red{color:#aa3328;margin-right:auto}.red:hover{background:#ffe7e4}.danger,.danger:hover{background:#a22f1e;color:white}.empty{text-align:center;padding:36px 12px}.empty p,#removeText{margin:10px 0 20px}
+#notice{position:fixed;margin:auto;bottom:20px;left:0;right:0;width:fit-content;max-width:90%;background:var(--ink);border-radius:14px;padding:13px 19px;color:white;box-shadow:0 3px 16px #23243833;z-index:5;font-size:15px}
+#notice:empty{display:none}#warning,.mode{padding:10px;background:#fff0dc;font-size:14px;text-align:center;color:#773708}
+#study{max-width:680px;margin:6px auto 0}.progress{height:8px;border-radius:9px;background:#eae7df;margin:12px 0 24px;overflow:hidden}.progress div{height:100%;background:#ffbe28}
+.flash{padding:36px 20px;text-align:center;min-height:304px;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:20px;box-shadow:0 7px #ece9e1,0 8px #dedbd3;background:#fff;border:1px solid #e5e2da}
+.flash>*{max-width:100%}.flash .tag{color:var(--muted)}.word{font-size:clamp(32px,6vw,54px)}.example{font-size:18px;color:#5d5d70;white-space:pre-line}.flash .back{font-size:24px;color:#6a6475;font-weight:600}
+#grade{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}#grade button{flex-direction:column;gap:3px;padding:14px 0;font-weight:700}#grade small{color:inherit;font-size:13px}#grade button:first-child{background:#ffe3de;color:#97352c}#grade button:nth-child(2){background:#ffedbd;color:#715013}#grade button:last-child{background:#d5f2e3;color:#146449}#grade button:hover{box-shadow:inset 0 0 0 2px currentColor}
+#flip{margin:30px auto 0;display:flex;width:100%;min-height:57px}.last{font-size:15px;text-align:center;margin:21px 0;color:var(--green)}.summary{padding:28px;text-align:center}.summary .art{max-width:220px;margin:auto}.summary h1{font-size:29px;margin-bottom:18px}.summary button{margin-top:22px}.result{display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;padding:14px 0}.result span{flex-shrink:0;text-align:right}
+@media(max-width:760px){
+header{padding:18px 0;flex-wrap:wrap}.date{order:4;width:100%;margin:6px 0 0;font-size:13px}.logo{font-size:23px}
+.hero{min-height:211px;padding:24px 5%}.hero .art{right:-3%;bottom:5%;width:48%}.copy{max-width:59%}.hero h1{font-size:30px}.hero p{font-size:14px}
+.sectionTitle{margin:25px 0 13px}h2{font-size:20px}.item{grid-template-columns:42px 1fr auto 44px;gap:0 12px;padding:15px 9px 15px 15px}.tile{grid-row:1/3;width:42px;height:42px}.item strong,.meaning{grid-column:2}.meaning{font-size:14px}.next,.item button{grid-row:1/3}.next{grid-column:3}.item button{grid-column:4}.tabs button{padding:0 11px;min-height:44px}
+}
+@media(max-width:520px){
+.hero{min-height:197px;border-radius:20px;padding:24px 16px}.hero .art{width:50%;right:-3%;bottom:9%}.tag{font-size:11px;gap:5px}.hero h1{font-size:clamp(22px,6.5vw,30px);margin:9px 0 21px}.hero button,header button.gold{min-height:45px;padding:0 14px;gap:8px;font-size:14px}.hero .copy{max-width:61%}.hero p{font-size:13px}
+.sectionTitle h2{font-size:18px}.tabs{padding:3px}.tabs button{font-size:13px;padding:0 10px}.item{gap:1px 9px;padding:13px 4px 13px 12px;grid-template-columns:36px 1fr auto 44px}.tile{width:36px;height:39px;border-radius:11px}.tile svg{width:21px}.next{font-size:12px;padding:5px 7px}.next svg{display:none}.item strong{font-size:16px}footer{font-size:12px}.actions button{padding:0 11px}dialog{padding:20px}#grade{gap:7px}#grade button{font-size:14px}.summary{padding:18px}.result{font-size:14px}.flash{min-height:268px}.flash .back{font-size:20px}.example{font-size:16px}
+}
+@media(max-width:365px){.sectionTitle{align-items:start;flex-direction:column}.hero .art{width:44%;right:-2%}.hero .copy{max-width:65%}.tile{display:none}.item{grid-template-columns:0 1fr auto 44px;padding-left:2px}.hero button{padding:0 10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div id="mode" class="mode" hidden></div><div id="warning" role="alert" hidden></div>
+<div class="wrap"><header>
+<div class="logo"><svg aria-hidden="true" width="42" height="42" viewBox="0 0 44 44" stroke="#252638" stroke-width="2.4" stroke-linejoin="round"><rect x="6" y="7" width="24" height="30" rx="5" transform="rotate(-14 18 22)" fill="#fff"/><g transform="rotate(10 25 22)"><rect x="13" y="6" width="25" height="32" rx="5" fill="#ffce56"/><path fill="#252638" d="M26 14Q26 21 19 22Q26 23 26 30Q26 23 33 22Q26 21 26 14Z"/></g></svg>Lật Từ</div>
+<div class="date"><i data-icon="calendar"></i><span id="date"></span></div>
+<button class="gold" id="add"><i data-icon="plus"></i>Thêm thẻ</button><button id="exit" hidden><i data-icon="x"></i>Thoát ôn</button>
+</header>
+<main><section id="home"><div class="hero"><div class="copy">
+<div class="tag"><i data-icon="sun"></i><span id="label">Ôn tập hôm nay</span></div>
+<h1 id="headline"></h1><p id="hint" hidden></p><button id="start" class="primary"></button></div>@@art</div>
+<div class="sectionTitle"><h2>Bộ thẻ của bạn</h2><div class="tabs" id="filters" aria-label="Lọc thẻ" role="group"><button id="all" aria-pressed="true">Tất cả</button><button id="onlyDue" aria-pressed="false">Đến hạn</button></div></div>
+<div id="cards" class="list"></div></section>
+<section id="study" hidden aria-label="Phiên ôn"><div id="review">
+<div class="bar"><strong id="position"></strong><small id="left"></small></div><div class="progress"><div id="fill"></div></div>
+<div class="flash" aria-live="polite" aria-atomic="true" id="flash"></div>
+<button id="flip" class="primary"><i data-icon="flip"></i>Lật thẻ</button>
+<div id="grade" hidden><button data-days="1">Chưa nhớ<small>Sau 1 ngày</small></button><button data-days="3">Khó<small>Sau 3 ngày</small></button><button data-days="7">Đã nhớ<small>Sau 7 ngày</small></button></div>
+<div id="last" class="last" role="status"></div></div>
+<div id="summary" class="summary" hidden>@@art<h1 id="finished" tabindex="-1"></h1><div id="results"></div><button class="primary" id="done">Về bộ thẻ<i data-icon="arrow"></i></button></div>
+</section></main>
+<footer><i data-icon="drive"></i><span id="local">Dữ liệu chỉ lưu trên trình duyệt này</span></footer></div>
+<dialog id="editor" aria-labelledby="formTitle"><form id="form" novalidate>
+<div class="bar"><h2 id="formTitle">Thêm thẻ</h2><button type="button" class="icon" aria-label="Đóng" id="close"><i data-icon="x"></i></button></div>
+<label for="term">Từ</label><input id="term" required autofocus placeholder="Ví dụ: recall" autocomplete="off" aria-describedby="termError"><span class="err" id="termError"></span>
+<label for="meaning">Nghĩa</label><input id="meaning" required placeholder="Ví dụ: nhớ lại" autocomplete="off" aria-describedby="meaningError"><span class="err" id="meaningError"></span>
+<label for="example">Câu ví dụ <span>(tùy chọn)</span></label><textarea id="example" placeholder="I recall the first lesson." rows="2"></textarea>
+<div class="actions"><button type="button" id="remove" class="red">Xóa thẻ</button><button type="button" id="cancel">Hủy</button><button type="submit" class="primary">Lưu</button></div></form></dialog>
+<dialog id="confirm" aria-labelledby="removeTitle"><h2 id="removeTitle">Xóa thẻ này?</h2><p id="removeText"></p><div class="actions"><button id="keep" autofocus>Giữ lại</button><button class="danger" id="delete">Xóa thẻ</button></div></dialog>
+<div id="notice" role="status" class="notice"></div>
+<script>@@js</script></body></html>
+

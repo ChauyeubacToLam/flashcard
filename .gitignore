@@ -1,0 +1,7 @@
+node_modules/
+work/lib/
+work/*.png
+work/*.jsonl
+work/lex.json
+__pycache__/
+.env*

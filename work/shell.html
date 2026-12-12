@@ -1,0 +1,45 @@
+<aside id="side">
+@@brand
+<nav id="nav">
+<button data-page="dashboard"><i data-icon="house"></i><span>Tổng quan</span></button>
+<button data-page="library"><i data-icon="layers"></i><span>Bộ thẻ</span></button>
+<button data-page="notebook"><i data-icon="book"></i><span>Sổ tay</span><b id="badge"></b></button>
+<button data-page="practice"><i data-icon="flip"></i><span>Ôn tập</span></button>
+<button data-page="games"><i data-icon="pad"></i><span>Quiz</span></button>
+<button data-page="ranking"><i data-icon="cup"></i><span>Xếp hạng</span></button>
+</nav>
+<div id="sidebottom"><button id="help"><i data-icon="help"></i>Cách học</button></div>
+</aside>
+<div class="wrap"><header>
+<button id="search"><i data-icon="search"></i><span>Tra từ điển</span><kbd>/</kbd></button>
+<div class="date"><i data-icon="calendar"></i><span id="date"></span></div>
+<button class="gold" id="add"><i data-icon="plus"></i>Thêm thẻ</button><button id="exit" hidden><i data-icon="x"></i>Thoát ôn</button>
+</header>
+<main><section id="home">
+<div id="intro" class="bar"><h1 id="title">Học từ vựng</h1><button class="play" id="play"><i data-icon="pad"></i>Chơi Quiz</button></div>
+<div class="dash" id="dash">
+<div class="hero"><div class="copy"><div class="tag"><i data-icon="sun"></i><span id="label">Ôn tập hôm nay</span></div>
+<h1 id="headline"></h1><p id="hint" hidden></p><button id="start" class="primary"></button></div>
+<svg class="sky" aria-hidden="true" viewBox="0 0 600 230" preserveAspectRatio="none"><circle cx="467" cy="106" r="94" fill="#ffffff" opacity=".4"/><path d="M250 230Q410 135 600 188V230Z" fill="#b6d7ff"/><path d="M360 230Q486 160 600 151V230Z" fill="#a6c6f7"/><path d="M291 66q0-15 14-16 8-28 36-6 18-1 18 22M526 90q0-11 16-14 10-30 34-9 18-1 18 23" fill="#fff" opacity=".7"/></svg>@@art</div>
+<div class="stats panel"><div class="bar"><h2>Tiến độ hôm nay</h2><i data-icon="focus"></i></div><div class="statbody">
+<div class="ring" id="ring"><div id="percent"></div></div>
+<div class="legend"><div><em></em>Đã ôn <b id="todayDone"></b></div><div><em></em>Cần ôn <b id="todayLeft"></b></div></div>
+</div><div class="statfoot"><i data-icon="book"></i><span id="wordcount"></span></div></div>
+</div>
+<section id="catalog">
+<div class="sectionTitle"><h2>Bộ thẻ nổi bật</h2><button class="link" id="more">Xem tất cả<i data-icon="arrow"></i></button></div>
+<div id="categories"><button data-cat="all">Tất cả</button><button data-cat="IELTS">IELTS</button><button data-cat="TOEIC">TOEIC</button></div>
+<div id="decks"></div></section>
+<div id="notebook">
+<div class="sectionTitle"><h2>Sổ tay của tôi</h2><div class="tabs" id="filters" aria-label="Lọc thẻ" role="group"><button id="all" aria-pressed="true">Tất cả</button><button id="onlyDue" aria-pressed="false">Đến hạn</button></div></div>
+<div id="cards" class="list"></div></div>
+<section id="games" hidden class="panel box">
+<div id="setup"><div class="gameicon"><i data-icon="pad"></i></div><h2>Thử thách 10 câu</h2><p>Chọn nghĩa đúng cho mỗi từ. Mỗi câu đúng được 100 điểm.</p>
+<label for="player">Biệt danh trên bảng xếp hạng</label><input maxlength="20" id="player" placeholder="Ví dụ: Mèo Cam" autocomplete="off"><span id="badName" class="err" role="alert"></span>
+<label for="pool">Bộ từ</label><select id="pool"></select><p id="scope"></p>
+<button class="primary" id="begin">Bắt đầu Quiz<i data-icon="arrow"></i></button></div>
+<div id="round" hidden><div class="bar"><b id="number"></b><b id="points"></b></div><div class="progress"><div id="roundBar"></div></div><p>Từ này có nghĩa là gì?</p><h2 id="question"></h2><div id="answers"></div><p id="feedback" role="status"></p><button class="primary" id="next" hidden>Câu tiếp theo</button></div>
+<div id="report" hidden><div class="gameicon"><i data-icon="cup"></i></div><h2 id="score"></h2><p id="verdict"></p><p id="saveScore" role="status"></p><div class="actionrow"><button id="replay" class="outline">Chơi lại</button><button id="toRank" class="primary">Xem xếp hạng</button></div><div id="mistakes"></div></div>
+</section>
+<section id="ranking" hidden><div class="bar ranktop"><p id="rankInfo"></p><button class="outline" id="reload"><i data-icon="flip"></i>Làm mới</button></div><div class="panel" id="board" aria-live="polite"></div></section>
+</section>

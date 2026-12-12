@@ -1,0 +1,13 @@
+Hãy tạo ngay một ứng dụng web tên “Lật Từ” để học sinh, sinh viên tự ôn từ Anh–Việt trên điện thoại và máy tính. Giao diện tiếng Việt, chữ rõ, nút lớn. Cho tôi bản chạy được để bấm thử.
+
+1. Mở app thấy ngày hôm nay, số thẻ cần ôn, nút Thêm thẻ, Bắt đầu ôn và danh sách có ngày ôn từng thẻ. Khi dùng lần đầu, cho sẵn ba thẻ mẫu có thể xóa là focus – tập trung, curious – tò mò, habit – thói quen. Không tạo lại thẻ người học đã xóa.
+
+2. Khi thêm thẻ, bắt buộc nhập Từ và Nghĩa. Câu ví dụ có thể bỏ trống. Nếu thiếu hoặc chỉ có khoảng trắng, báo lỗi ngay cạnh ô tương ứng và giữ nguyên danh sách. Nếu hợp lệ, bấm Lưu sẽ làm trống form, đưa thẻ lên đầu danh sách và cho ôn ngay hôm nay. Cho sửa thẻ và hỏi lại trước khi xóa.
+
+3. Bắt đầu ôn chỉ lấy thẻ có ngày ôn từ hôm nay trở về trước. Hiện từng từ, giấu đáp án. Bấm Lật thẻ mới hiện nghĩa, ví dụ nếu có và ba nút tự đánh giá.
+
+4. Tính từ ngày hiện tại trên thiết bị, Chưa nhớ hẹn sau 1 ngày, Khó sau 3 ngày, Đã nhớ sau 7 ngày. Hiện ngày mới theo dạng ngày/tháng/năm, đưa thẻ ra khỏi phiên ngay và chuyển sang thẻ kế tiếp. Hết thẻ thì báo hoàn thành và cho xem lại lịch.
+
+5. Lưu thẻ và ngày ôn bằng localStorage để tải lại vẫn còn. Chỉ chạy trên trình duyệt, không đăng nhập, không máy chủ riêng, không gọi AI hay API bên ngoài.
+
+Trước khi kết thúc, kiểm tra ba tình huống. Bỏ trống nghĩa thì không tạo thẻ. Chọn Khó thì ngày ôn tăng 3 ngày và thẻ rời phiên. Tải lại thì thẻ vẫn trong danh sách và chưa đến hạn. Nêu rõ ca nào bạn chưa chạy được.

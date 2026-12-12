@@ -1,0 +1,119 @@
+IELTS|Giao tiếp & xã hội|0
+interact|tương tác|Children learn to interact through play.
+community|cộng đồng|The library serves the local community.
+perspective|góc nhìn|Travel can change your perspective.
+influence|ảnh hưởng|Parents have a strong influence on children.
+diversity|sự đa dạng|The festival celebrates cultural diversity.
+cooperate|hợp tác|The two schools cooperate on research.
+debate|cuộc tranh luận|The proposal led to a public debate.
+attitude|thái độ|Her attitude towards work has changed.
+barrier|rào cản|Language can be a barrier to friendship.
+awareness|nhận thức|The campaign raised awareness of food waste.
+
+IELTS|Giáo dục|1
+curriculum|chương trình học|The school introduced a new curriculum.
+scholarship|học bổng|She won a scholarship to study abroad.
+tuition|học phí|The grant covers tuition and books.
+assessment|sự đánh giá|Continuous assessment is part of the course.
+compulsory|bắt buộc|School attendance is compulsory here.
+academic|thuộc học thuật|We discussed academic writing.
+literacy|khả năng đọc viết|The project promotes adult literacy.
+enroll|ghi danh|You can enroll in the course online.
+lecture|bài giảng|I attended a lecture on economics.
+graduate|tốt nghiệp|I hope to graduate next spring.
+
+TOEIC|Công tác & du lịch|2
+itinerary|lịch trình chuyến đi|Please check the updated itinerary.
+reservation|việc đặt chỗ|I made a reservation for two nights.
+departure|sự khởi hành|Check the departure time on your ticket.
+boarding pass|thẻ lên máy bay|Please show your boarding pass.
+accommodation|chỗ ở|The company pays for accommodation.
+delay|sự chậm trễ|Heavy rain caused a delay.
+destination|điểm đến|Seoul is our final destination.
+shuttle|xe đưa đón|The hotel shuttle runs every hour.
+fare|giá vé|The bus fare includes one transfer.
+reimburse|hoàn trả chi phí|We will reimburse your travel expenses.
+
+TOEIC|Văn phòng|5
+appointment|cuộc hẹn|I have an appointment at noon.
+meeting|cuộc họp|The weekly meeting starts at ten.
+agenda|chương trình nghị sự|The budget is on the agenda.
+colleague|đồng nghiệp|A colleague offered to help.
+conference|hội nghị|We attended a sales conference.
+reschedule|đổi lịch|Can we reschedule the interview?
+attachment|tệp đính kèm|The invoice is in the attachment.
+approve|phê duyệt|The manager will approve the request.
+department|phòng ban|She works in the marketing department.
+proposal|đề xuất|They accepted our proposal.
+
+IELTS|Môi trường|4
+sustainable|bền vững|The city needs sustainable transport.
+emission|sự phát thải|The law limits the emission of harmful gases.
+renewable|có thể tái tạo|Wind is a renewable energy source.
+biodiversity|đa dạng sinh học|Forest loss threatens biodiversity.
+deforestation|nạn phá rừng|Deforestation can increase flood risk.
+conservation|sự bảo tồn|The park supports wildlife conservation.
+ecosystem|hệ sinh thái|The lake has a fragile ecosystem.
+drought|hạn hán|The drought damaged local crops.
+resource|nguồn tài nguyên|Clean water is a valuable resource.
+contaminate|làm ô nhiễm|Waste can contaminate groundwater.
+
+TOEIC|Nhà hàng & dịch vụ|3
+menu|thực đơn|May I see the menu?
+order|đặt món|Are you ready to order?
+receipt|biên lai|Please keep your receipt.
+complimentary|miễn phí|Guests enjoy a complimentary breakfast.
+beverage|đồ uống|A beverage is included with lunch.
+catering|dịch vụ ăn uống|We booked catering for the event.
+ingredient|nguyên liệu|Flour is the main ingredient.
+available|có sẵn|A table is available by the window.
+customer|khách hàng|Every customer receives a discount.
+recommend|đề xuất, giới thiệu|Can you recommend a local dish?
+
+IELTS|Khoa học & công nghệ|5
+innovation|sự đổi mới|Investment can encourage innovation.
+research|nghiên cứu|The team conducts research on sleep.
+evidence|bằng chứng|The data provide strong evidence.
+hypothesis|giả thuyết|The results support our hypothesis.
+device|thiết bị|This device measures air quality.
+automation|tự động hóa|Automation can reduce repetitive work.
+efficient|hiệu quả, ít lãng phí|The new engine is more efficient.
+access|quyền tiếp cận|Students need access to reliable information.
+privacy|quyền riêng tư|The app respects user privacy.
+digital|thuộc kỹ thuật số|Students need digital skills.
+
+TOEIC|Tuyển dụng|0
+applicant|ứng viên|Each applicant must submit a résumé.
+vacancy|vị trí còn trống|We have a vacancy in sales.
+qualification|bằng cấp|A teaching qualification is required.
+recruit|tuyển dụng|We plan to recruit five engineers.
+salary|lương cố định|The position offers a competitive salary.
+benefit|phúc lợi|Paid leave is a valuable benefit.
+experience|kinh nghiệm|Do you have experience in retail?
+interview|phỏng vấn|We will interview three candidates.
+contract|hợp đồng|Please read the contract carefully.
+promotion|sự thăng chức|She earned a promotion last year.
+
+IELTS|Sức khỏe & lối sống|3
+nutrition|dinh dưỡng|Good nutrition supports growth.
+balanced|cân bằng|She follows a balanced diet.
+sedentary|ít vận động|He has a sedentary job.
+well-being|trạng thái khỏe mạnh|The school supports student well-being.
+anxiety|sự lo âu|Many students feel anxiety before exams.
+physical|thuộc thể chất|Walking is a form of physical activity.
+mental|thuộc tinh thần|Rest can reduce mental fatigue.
+prevention|sự phòng ngừa|The program focuses on injury prevention.
+recover|hồi phục|It took her a week to recover.
+routine|nếp sinh hoạt|Reading is part of my evening routine.
+
+TOEIC|Mua bán & vận chuyển|2
+invoice|hóa đơn thanh toán|We sent the invoice by email.
+shipment|lô hàng|The shipment arrived yesterday.
+warehouse|kho hàng|The goods are in our warehouse.
+supplier|nhà cung cấp|We contacted a new supplier.
+inventory|hàng tồn kho|The store checks its inventory weekly.
+purchase|mua hàng|You can purchase tickets online.
+refund|khoản tiền hoàn lại|We issued a full refund.
+discount|giảm giá|Members receive a ten percent discount.
+delivery|việc giao hàng|Delivery takes three days.
+warranty|bảo hành|The laptop comes with a one-year warranty.
